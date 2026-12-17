@@ -3,10 +3,10 @@
 images:
   backend:
     repository: vbot-acr-registry-vpc.cn-beijing.cr.aliyuncs.com/vbot-platform/multica-backend
-    tag: v0.16.0-smtp-feishu-0ef689bbc-d857d18888fd
+    tag: v0.16.1-smtp-feishu-b28c8634f-81b114260bd8
   frontend:
     repository: vbot-acr-registry-vpc.cn-beijing.cr.aliyuncs.com/vbot-platform/multica-web
-    tag: v0.16.0-smtp-feishu-0ef689bbc-d857d18888fd
+    tag: v0.16.1-smtp-feishu-b28c8634f-81b114260bd8
 existingSecret: multica-secrets
 postgres:
   external:
